@@ -1048,6 +1048,7 @@ published	technology/computer/design/solid	SOLID	SOLID	0	SOLID object-oriented d
 published	technology/computer/digital_certificate	Digital Certificate	Digital Certificate	0	How digital certificates bind identities to public keys, how trust chains work, and what signatures can verify.	article
 published	technology/computer/digital_certificate/structure	Structure	Structure	0	Digital certificate layout: Version 1, extensions including SANs, critical extensions, and properties.	article
 published	technology/computer/email	Email	Email	0	Working notes on Email: Free.	article
+draft	technology/computer/email/authentication	Authentication	Email Authentication	0	How SPF, DKIM and DMARC check the sender's domain, what forwarding changes, and how to verify your own email setup.	article
 published	technology/computer/email/free	Free	Free	0	Free Gmail custom-domain routing: five domains, verified recipients only; CC raises the domain cap.	article
 published	technology/computer/future	Future	Future	0	Near-term (2024–2025) bets: generative AI, AR/VR, green tech; then printing a computer, and the limits of an LLM assistant.	article
 published	technology/computer/hardware	Hardware	Hardware	0	Working notes on Hardware: Front Panel Audio.	article
