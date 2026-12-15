@@ -23,6 +23,7 @@
 	<p>
 		An <strong>MX record</strong> answers a separate question. It directs incoming mail for a domain to the servers that receive it. The receiver tries the lowest preference number first. You can change an outgoing sender’s SPF or DKIM setup without changing where replies are delivered.
 	</p>
+	<link rel="stylesheet" href="/resource/components/dmarc-flow.css">
 	<?php $img_title='dmarc-flow'; $ext='svg'; $alt='The receiving server checks SPF and DKIM. DMARC passes if either check passes with a domain that aligns with the visible From address.'; $center='true'; require('Fragment/Component_image.php') ?>
 	<h3>Why can SPF pass for a store receipt sent by someone else?</h3>
 	<p>

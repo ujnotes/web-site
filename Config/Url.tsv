@@ -490,3 +490,4 @@ resource/components/	quick-select	css
 technology/computer/algorithm/	quickselect	jpg
 technology/computer/email/	authentication	jpg
 technology/computer/email/authentication/	dmarc-flow	svg
+resource/components/	dmarc-flow	css

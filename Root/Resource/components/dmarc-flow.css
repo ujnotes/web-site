@@ -1,0 +1,4 @@
+/* Clip the embedded document and its canvas to the same rounded outline. */
+#message .content-image object[data$="/dmarc-flow.svg"] {
+    clip-path: inset(0 round 3.75% / 4.44%);
+}
