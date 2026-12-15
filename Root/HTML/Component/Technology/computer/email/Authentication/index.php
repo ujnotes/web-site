@@ -1,5 +1,5 @@
 <div id='message'>
-		<?php $alt='A magnifying glass reveals the highlighted return address on the envelope. A separate page highlights the From address, and the wax seal bears a check mark.'; require('../HTML/Fragment/Component_cover.php') ?>
+		<?php $alt='A magnifying glass rests over a check-marked wax seal that closes the envelope flap. The return address is highlighted on the envelope and the From address at the top of the letter.'; require('../HTML/Fragment/Component_cover.php') ?>
 	<h2 class='center'><?php echo $desc; ?></h2>
 	<h3>What is email authentication?</h3>
 	<p>
