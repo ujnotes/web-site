@@ -1,5 +1,6 @@
 <div id='message'>
-		<h3>What does it mean to lose a job?</h3>
+		<style>#title-container{min-width:0!important}</style>
+	<h3>What does it mean to lose a job?</h3>
 	<p>
 		A job can be a source of livelihood, relationships, routine, purpose and recognition. When someone loses employment, all these things may be affected together.
 	</p>
@@ -101,7 +102,7 @@
 		People should have the freedom to decide where they find meaning.
 	</p>
 	<p>
-		The question of life after employment is therefore economic, social and philosophical. For a broader view, see <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future" data-target="technology/computer/artificial_intelligence/future" data-title="A World Beyond Jobs">A World Beyond Jobs</a> and <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/transition" data-target="technology/computer/artificial_intelligence/future/transition" data-title="Planning the Transition">Planning the Transition</a>.
+		The question of life after employment is therefore economic, social and philosophical. For a broader view, see <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/a_world_beyond_jobs" data-target="technology/computer/artificial_intelligence/future/a_world_beyond_jobs" data-title="A World Beyond Jobs">A World Beyond Jobs</a> and <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/transition" data-target="technology/computer/artificial_intelligence/future/transition" data-title="Planning the Transition">Planning the Transition</a>.
 	</p>
 	<div id='content-body-separator' class='center'></div>
 	<p>
