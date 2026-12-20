@@ -142,9 +142,6 @@
 		<loc>https://ujnotes.com/hi/about</loc>
 	</url>
 	<url>
-		<loc>https://ujnotes.com/faq</loc>
-	</url>
-	<url>
 		<loc>https://ujnotes.com/hi/faq</loc>
 	</url>
 	<url>
@@ -166,13 +163,7 @@
 		<loc>https://ujnotes.com/hi/roadmap</loc>
 	</url>
 	<url>
-		<loc>https://ujnotes.com/changelog</loc>
-	</url>
-	<url>
 		<loc>https://ujnotes.com/hi/changelog</loc>
-	</url>
-	<url>
-		<loc>https://ujnotes.com/timeline</loc>
 	</url>
 	<url>
 		<loc>https://ujnotes.com/hi/timeline</loc>
@@ -196,25 +187,13 @@
 		<loc>https://ujnotes.com/hi/world</loc>
 	</url>
 	<url>
-		<loc>https://ujnotes.com/computer</loc>
-	</url>
-	<url>
 		<loc>https://ujnotes.com/hi/computer</loc>
-	</url>
-	<url>
-		<loc>https://ujnotes.com/about_me</loc>
 	</url>
 	<url>
 		<loc>https://ujnotes.com/hi/about_me</loc>
 	</url>
 	<url>
-		<loc>https://ujnotes.com/philosophy</loc>
-	</url>
-	<url>
 		<loc>https://ujnotes.com/hi/philosophy</loc>
-	</url>
-	<url>
-		<loc>https://ujnotes.com/computer/game</loc>
 	</url>
 	<url>
 		<loc>https://ujnotes.com/hi/computer/game</loc>
@@ -635,4 +614,7 @@
 	<loc>https://ujnotes.com/technology/computer/email/authentication</loc>
 </url>
 
+	<url>
+		<loc>https://ujnotes.com/business/insurance</loc>
+	</url>
 </urlset>
