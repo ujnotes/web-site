@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 
-FROM php:8.0.9-apache
+FROM php:8.4-apache-bookworm
 
 ENV SRVROOT=/etc/apache2/
 
