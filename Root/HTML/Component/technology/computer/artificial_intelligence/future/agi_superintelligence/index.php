@@ -1,5 +1,6 @@
 <div id='message'>
-		<h3>What is artificial general intelligence?</h3>
+		<style>#title-container{min-width:0!important}</style>
+	<h3>What is artificial general intelligence?</h3>
 	<p>
 		A system designed to play chess may play chess better than any human player. Its abilities are concentrated upon a relatively specific problem.
 	</p>
@@ -101,7 +102,7 @@
 		These questions require scientists, engineers, philosophers, economists, policymakers, communities and many other people. Our social capacity to handle change deserves sustained effort.
 	</p>
 	<p>
-		See <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/transition" data-target="technology/computer/artificial_intelligence/future/transition" data-title="Planning the Transition">Planning the Transition</a>, <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/dharma" data-target="technology/computer/artificial_intelligence/future/dharma" data-title="Dharma for Synthetic Intelligence">Dharma for Synthetic Intelligence</a> and <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future" data-target="technology/computer/artificial_intelligence/future" data-title="A World Beyond Jobs">A World Beyond Jobs</a>.
+		See <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/transition" data-target="technology/computer/artificial_intelligence/future/transition" data-title="Planning the Transition">Planning the Transition</a>, <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/dharma" data-target="technology/computer/artificial_intelligence/future/dharma" data-title="Dharma for Synthetic Intelligence">Dharma for Synthetic Intelligence</a> and <a class="content-link XURL" href="/technology/computer/artificial_intelligence/future/a_world_beyond_jobs" data-target="technology/computer/artificial_intelligence/future/a_world_beyond_jobs" data-title="A World Beyond Jobs">A World Beyond Jobs</a>.
 	</p>
 	<div id='content-body-separator' class='center'></div>
 	<p>
