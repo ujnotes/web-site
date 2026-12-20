@@ -1,5 +1,5 @@
 <div id='message'>
-		<style>#title-container{min-width:0!important}</style>
+		<style>#title-container{min-width:0!important}#message .ncms-equation{box-sizing:border-box;width:80%;max-width:100%;min-width:0;margin:1.45em auto;padding:1em .65em;border:1px solid color-mix(in srgb,currentColor 16%,transparent);border-radius:.4em;background:color-mix(in srgb,currentColor 5%,transparent);text-align:center;overflow-x:auto}#message .ncms-equation math{font-family:math,"Cambria Math","STIX Two Math",serif;font-size:1.13em;color:inherit;margin-inline:auto;display:block math;width:max-content;max-width:none}#message .ncms-equation mtd{padding:.2em .2em}#message .ncms-equation mtd[columnalign='right']{text-align:right}#message .ncms-equation mtd[columnalign='left']{text-align:left}#message .ncms-equation [mathvariant="bold"]{font-weight:700}#message table{box-sizing:border-box;width:80%;max-width:100%;table-layout:fixed;border-collapse:collapse;margin:1.45em auto;background:color-mix(in srgb,currentColor 5%,transparent);border:1px solid color-mix(in srgb,currentColor 16%,transparent);font-variant-numeric:tabular-nums}#message table td{font-size:1em;color:inherit;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 13%,transparent);padding:.65em .6em;text-align:right;vertical-align:middle;overflow-wrap:break-word;line-height:1.3}#message table td:first-child{text-align:left}#message table td+td{font-weight:500}#message table tr:first-child td{font-weight:650;font-size:.88em;background:color-mix(in srgb,currentColor 7%,transparent)}#message table tr:last-child td{border-bottom:0}@media(max-width:600px){#message .ncms-equation,#message table{width:calc(100% - 12px)}}@media(max-width:450px){#message .ncms-equation{padding:.75em .25em}#message .ncms-equation math{font-size:1em}#message table td{padding:.5em .4em;font-size:.94em}}</style>
 	<h3>Who pays for the funeral?</h3>
 	<p>
 		In the town of Lanuvium, near Rome, there was an association whose members worshipped Diana and Antinous. In 136 CE, its rules were inscribed in stone. They covered everything from who should bring bread and wine to a communal dinner to how the association would arrange funerals for its members.
@@ -7,26 +7,21 @@
 	<p>
 		To join, a person had to contribute a fee and a jar of wine. Monthly dues went into a common treasury. When funeral arrangements were needed for a member whose payments were up to date, the association set aside an allowance, part of which was distributed among those attending the funeral pyre. <a class="content-link" href="https://philipharland.com/greco-roman-associations/310-regulations-of-the-worshippers-of-diana-and-antinous/" target="_blank" rel="noopener noreferrer">The rules survive in this inscription.</a>
 	</p>
-	<blockquote>
-		Joining fee = 100 sesterces<br>
-		Annual dues = 15 sesterces<br>
-		Funeral allowance = 300 sesterces<br>
-		Share at the pyre = 50 sesterces
-	</blockquote>
+	<table>
+		<tr><td>Payment</td><td>Sesterces</td></tr>
+		<tr><td>Joining fee</td><td>100</td></tr>
+		<tr><td>Annual dues</td><td>15</td></tr>
+		<tr><td>Funeral allowance</td><td>300</td></tr>
+		<tr><td>Share at the pyre</td><td>50</td></tr>
+	</table>
 	<p>
 		Imagine putting the equivalent of those annual dues aside in a personal savings fund. It would take years to build up the amount of the funeral allowance.
 	</p>
-	<blockquote>
-		Years of saving = 300 ÷ 15 = <strong>20 years</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mfrac><mrow><mn>300</mn><mtext> </mtext><mtext>sesterces</mtext></mrow><mrow><mn>15</mn><mtext> </mtext><mtext>sesterces/year</mtext></mrow></mfrac><mo>=</mo><mn>20</mn><mtext> </mtext><mtext>years</mtext></mrow></math></div>
 	<p>
 		A family might need to arrange a funeral well before those savings were sufficient. But consider what happens when a whole group contributes to the same treasury. Their combined dues can cover several funeral allowances each year.
 	</p>
-	<blockquote>
-		Members = 100<br>
-		Total annual dues = 100 × 15 = 1,500 sesterces<br>
-		Funeral allowances covered = 1,500 ÷ 300 = <strong>5</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mn>100</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mn>15</mn></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>1</mn><mrow><mo>,</mo></mrow><mn>500</mn><mtext> </mtext><mtext>sesterces</mtext></mtd></mtr><mtr><mtd columnalign="right"><mfrac><mrow><mn>1</mn><mrow><mo>,</mo></mrow><mn>500</mn></mrow><mrow><mn>300</mn></mrow></mfrac></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>5</mn><mtext> </mtext><mtext>funerals</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		Once the treasury had built up sufficient funds, the association could arrange a funeral for a member whose own contributions amounted to only a fraction of its cost.
 	</p>
@@ -46,13 +41,7 @@
 	<p>
 		An insurer offers to cover the entire loss for a fixed annual premium. To decide whether to buy the policy, you do a little arithmetic. Assume for simplicity that the shop either suffers the full loss or suffers no loss at all.
 	</p>
-	<blockquote>
-		Chance of fire = 1%<br>
-		Loss in a fire = ₹1,00,000<br>
-		Expected loss = 1% × ₹1,00,000 = <strong>₹1,000</strong><br>
-		Annual premium = ₹1,500<br>
-		Difference = ₹1,500 − ₹1,000 = ₹500
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mtext>Expected loss</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>1</mn><mi>%</mi><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1 lakh</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹1,000</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Premium</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1,500</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Difference</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1,500</mtext><mspace width="0.167em"></mspace><mo>−</mo><mspace width="0.167em"></mspace><mtext>₹1,000</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹500</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		The premium is higher than the loss you would expect on average. It might be tempting to keep the premium aside instead, since a year without a fire is the most likely outcome.
 	</p>
@@ -69,20 +58,11 @@
 	<p>
 		Imagine an insurer selling the same policy to thousands of shops like yours. It collects the premiums at the beginning of the year and sets aside money for the claims it expects to receive.
 	</p>
-	<blockquote>
-		Shops insured = 10,000<br>
-		Premium income = 10,000 × ₹1,500 = ₹1.5 crore<br>
-		Expected claims = 10,000 × 1% = 100<br>
-		Expected payout = 100 × ₹1 lakh = ₹1 crore<br>
-		Expected balance = ₹1.5 crore − ₹1 crore = <strong>₹50 lakh</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mtext>Premiums</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1,500</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1.5 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Expected claims</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mn>1</mn><mi>%</mi><mo>=</mo><mn>100</mn></mtd></mtr><mtr><mtd columnalign="right"><mtext>Expected payout</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>100</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1 lakh</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Balance</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1.5 crore</mtext><mspace width="0.167em"></mspace><mo>−</mo><mspace width="0.167em"></mspace><mtext>₹1 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹50 lakh</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		The expected balance must cover the costs of running the business, investigating claims and keeping capital available for difficult years. In a particularly bad year, the entire premium income could go towards claims alone.
 	</p>
-	<blockquote>
-		Claims in a bad year = 150<br>
-		Total payout = 150 × ₹1 lakh = <strong>₹1.5 crore</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mn>150</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1 lakh</mtext><mo>=</mo><mtext mathvariant="bold">₹1.5 crore</mtext></mrow></math></div>
 	<p>
 		This is why getting the estimates right matters so much. In a real portfolio, fires would cause varying amounts of damage, so the insurer must estimate both how frequently claims occur and how expensive they tend to be. <a class="content-link" href="https://www.actuarialstandardsboard.org/asops/propertycasualty-ratemaking/" target="_blank" rel="noopener noreferrer">Property and casualty insurance ratemaking.</a>
 	</p>
@@ -92,34 +72,21 @@
 	<p>
 		Say the year ends with a few more claims than expected. The amount the insurer has to pay out increases considerably. Spread across all its policies, however, the additional cost per shop is much smaller.
 	</p>
-	<blockquote>
-		Extra claims = 110 − 100 = 10<br>
-		Extra payout = 10 × ₹1 lakh = ₹10 lakh<br>
-		Extra per shop = ₹10 lakh ÷ 10,000 = <strong>₹100</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mo stretchy="false">(</mo><mn>110</mn><mo>−</mo><mn>100</mn><mo stretchy="false">)</mo><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1 lakh</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹10 lakh</mtext></mtd></mtr><mtr><mtd columnalign="right"><mfrac><mrow><mtext>₹10 lakh</mtext></mrow><mrow><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn></mrow></mfrac></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹100</mtext><mtext> </mtext><mtext>per shop</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		We can quantify the variation in the number of claims using the standard deviation, a measure of how much the results tend to vary around the expected value. For a pool of n independent shops, each with the same probability p of a fire, we can calculate the standard deviation (SD) of the claim count.
 	</p>
-	<blockquote>
-		Claim count standard deviation = √(n × p × (1 − p))
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>σ</mi><mrow><mtext>claims</mtext></mrow></msub><mo>=</mo><msqrt><mrow><mi>n</mi><mi>p</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false">)</mo></mrow></msqrt></mrow></math></div>
 	<p>
 		Here is what happens when we expand the pool of shops while keeping their individual risks the same.
 	</p>
-	<blockquote>
-		<strong>10,000 shops</strong><br>
-		Expected claims = 100<br>
-		Claim count SD ≈ 10<br>
-		Total payout SD ≈ ₹10 lakh<br>
-		Per-shop loss SD ≈ ₹10 lakh ÷ 10,000 = <strong>₹100</strong>
-	</blockquote>
-	<blockquote>
-		<strong>40,000 shops</strong><br>
-		Expected claims = 400<br>
-		Claim count SD ≈ 20<br>
-		Total payout SD ≈ ₹20 lakh<br>
-		Per-shop loss SD ≈ ₹20 lakh ÷ 40,000 = <strong>₹50</strong>
-	</blockquote>
+	<table>
+		<tr><td>Measure</td><td>10,000 shops</td><td>40,000 shops</td></tr>
+		<tr><td>Expected claims</td><td>100</td><td>400</td></tr>
+		<tr><td>Claim count SD</td><td>≈ 10</td><td>≈ 20</td></tr>
+		<tr><td>Total payout SD</td><td>≈ ₹10 lakh</td><td>≈ ₹20 lakh</td></tr>
+	</table>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mfrac><mrow><mtext>₹10 lakh</mtext></mrow><mrow><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn></mrow></mfrac></mtd><mtd columnalign="center"><mo>≈</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹100</mtext><mtext> </mtext><mtext>per shop</mtext></mtd></mtr><mtr><mtd columnalign="right"><mfrac><mrow><mtext>₹20 lakh</mtext></mrow><mrow><mn>40</mn><mrow><mo>,</mo></mrow><mn>000</mn></mrow></mfrac></mtd><mtd columnalign="center"><mo>≈</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹50</mtext><mtext> </mtext><mtext>per shop</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		Notice what happens as the insurer grows. The variation in the total payout increases, but the variation in the average loss per shop decreases. The expected loss per shop stays the same. Larger pools of independent risks allow the insurer to estimate the average loss with greater confidence.
 	</p>
@@ -127,14 +94,7 @@
 	<p>
 		Consider another insurer, this time covering shops against flooding. They all happen to be on the same floodplain. Imagine a severe flood occurs only rarely, but whenever it does, every shop suffers the same amount of damage.
 	</p>
-	<blockquote>
-		Shops insured = 10,000<br>
-		Chance of flood = 1%<br>
-		Loss per shop in a flood = ₹1 lakh<br>
-		Payout in a flood = 10,000 × ₹1 lakh = <strong>₹100 crore</strong><br>
-		Expected payout = 1% × ₹100 crore = ₹1 crore<br>
-		Expected loss per shop = ₹1 crore ÷ 10,000 = ₹1,000
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mtext>Flood payout</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹1 lakh</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext mathvariant="bold">₹100 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Expected payout</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mn>1</mn><mi>%</mi><mspace width="0.167em"></mspace><mi>×</mi><mspace width="0.167em"></mspace><mtext>₹100 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1 crore</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Per shop</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mfrac><mrow><mtext>₹1 crore</mtext></mrow><mrow><mn>10</mn><mrow><mo>,</mo></mrow><mn>000</mn></mrow></mfrac></mtd></mtr><mtr><mtd columnalign="right"></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹1,000</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		The expected loss is the same as before. On paper, the figures look familiar. But this insurer has a very different experience. In a flood-free year it has no claims. In a year with a flood, it has to find the money to compensate every shop at once.
 	</p>
@@ -154,22 +114,19 @@
 	<p>
 		Return to the shop from earlier. You find a policy with a deductible and a payout limit. The deductible is the amount of a covered loss that you pay first. The limit is the maximum the insurer will pay.
 	</p>
-	<blockquote>
-		Deductible = ₹10,000<br>
-		Payout limit = ₹50,000
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="right"><mtext>Deductible</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹10,000</mtext></mtd></mtr><mtr><mtd columnalign="right"><mtext>Payout limit</mtext></mtd><mtd columnalign="center"><mo>=</mo></mtd><mtd columnalign="left"><mtext>₹50,000</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		A small electrical fire could leave the shopkeeper paying for the repairs entirely. A larger fire might result in a claim where the insurer pays the amount above the deductible. For more serious damage, the maximum payout becomes important.
 	</p>
 	<p>
 		Here is how the cost would be shared under this policy for different amounts of covered damage.
 	</p>
-	<blockquote>
-		<strong>Covered damage = insurer payout + owner’s share</strong><br>
-		₹8,000 = ₹0 + ₹8,000<br>
-		₹30,000 = ₹20,000 + ₹10,000<br>
-		₹1,00,000 = ₹50,000 + ₹50,000
-	</blockquote>
+	<table>
+		<tr><td>Covered damage</td><td>Insurer pays</td><td>Owner pays</td></tr>
+		<tr><td>₹8,000</td><td>₹0</td><td>₹8,000</td></tr>
+		<tr><td>₹30,000</td><td>₹20,000</td><td>₹10,000</td></tr>
+		<tr><td>₹1,00,000</td><td>₹50,000</td><td>₹50,000</td></tr>
+	</table>
 	<p>
 		Even with insurance, the shopkeeper in the last example would still have a substantial bill to pay before reopening. If the cause of the fire falls under an exclusion in the policy, the whole bill could fall to the owner.
 	</p>
@@ -179,12 +136,7 @@
 	<p>
 		When I try to understand a policy, I find it helpful to start with the bill I’m worried about. In the shopkeeper’s position, I would work out how much it would cost to reopen, how much I could raise myself and what the insurer would contribute.
 	</p>
-	<blockquote>
-		Cost of reopening = ₹1 lakh<br>
-		Available savings = ₹10,000<br>
-		Insurance payout = ₹50,000<br>
-		Shortfall = ₹1 lakh − ₹10,000 − ₹50,000 = <strong>₹40,000</strong>
-	</blockquote>
+	<div class='ncms-equation' style='max-width:100%;overflow-x:auto'><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mtable><mtr><mtd columnalign="center"><mtext>₹1 lakh</mtext><mo>−</mo><mo stretchy="false">(</mo><mtext>₹10,000</mtext><mo>+</mo><mtext>₹50,000</mtext><mo stretchy="false">)</mo></mtd></mtr><mtr><mtd columnalign="center"><mo>=</mo><mtext mathvariant="bold">₹40,000</mtext><mtext> </mtext><mtext>shortfall</mtext></mtd></mtr></mtable></mrow></math></div>
 	<p>
 		That shortfall is money I would still need to find before I could open the shop again. Working it out while choosing cover helps me understand what the premium buys.
 	</p>
