@@ -1,5 +1,6 @@
 <div id='message'>
-		<h3>Who pays for the funeral?</h3>
+		<style>#title-container{min-width:0!important}</style>
+	<h3>Who pays for the funeral?</h3>
 	<p>
 		In the town of Lanuvium, near Rome, there was an association whose members worshipped Diana and Antinous. In 136 CE, its rules were inscribed in stone. They covered everything from who should bring bread and wine to a communal dinner to how the association would arrange funerals for its members.
 	</p>
