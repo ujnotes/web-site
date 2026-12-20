@@ -1219,5 +1219,5 @@ published	philosophy/murphys_law	Murphy’s Law	Murphy’s Law: Leave Room for S
 published	philosophy/law	Laws	Laws: Rules of Nature and Rules We Make	0	Understanding mathematical, scientific, social, legal and informal laws: what supports them, where they apply, and why their differences matter.	article
 published	technology/computer/algorithm/quick_sort	Quick Sort	Quick Sort	0	Quicksort sorts by partitioning values around a pivot, then recursively sorting each side. See how pivot placement differs from schemes such as Lomuto and Hoare.	article
 published	technology/computer/algorithm/quickselect	Quickselect	Quickselect	0	Quickselect finds the value at a chosen rank without sorting the entire collection, using pivot-based partitioning.	article
-published	business/insurance	Insurance	Why we buy insurance	0	How sharing uncertain losses can protect families and businesses, from a Roman funeral association to a small shop.	article
+published	business/insurance	Insurance	What is insurance?	0	What insurance is, how people share risk, and why families and businesses pay premiums to protect themselves from uncertain losses.	article
 published	business/insurance/risk_mathematics	Mathematics of insurance	The mathematics of insurance	0	Worked examples of expected loss, insurance premiums, risk pooling, correlated losses and policy payouts.	article

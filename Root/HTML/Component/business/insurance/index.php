@@ -1,5 +1,11 @@
 <div id='message'>
 		<style>#title-container{min-width:0!important}</style>
+	<p>
+		Insurance is an arrangement in which an insurer agrees to cover specified financial losses in exchange for a payment called a premium. The insurer pools premiums from many people or businesses and uses those funds, along with its reserves, to pay claims when covered events occur.
+	</p>
+	<p>
+		The idea is that a large, uncertain expense for one person can become a more manageable shared cost across a group. To see how this works, we can go back almost two thousand years.
+	</p>
 	<h3>Who pays for the funeral?</h3>
 	<p>
 		In the town of Lanuvium, near Rome, there was an association whose members worshipped Diana and Antinous. In 136 CE, its rules were inscribed in stone. They covered everything from who should bring bread and wine to a communal dinner to how the association would arrange funerals for its members.
@@ -19,7 +25,7 @@
 	<p>
 		The same underlying idea is still familiar to us today.
 	</p>
-	<h3>The shopkeeper's dilemma</h3>
+	<h3>Why do we buy insurance?</h3>
 	<p>
 		Imagine you run a small shop. You have money tied up in the goods on the shelves and the fittings you bought when you opened. A serious fire could leave you with a considerable bill before you can open your doors again.
 	</p>
