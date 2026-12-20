@@ -20,7 +20,7 @@
 	<title><?php echo $desc.' - '.$config['project_title']; ?></title>
 <?php if($bPublish) {
 		if(!empty($config['google_tag_id']))
-			require '../JS/Fragment/GA_HeadScript.php';
+			require '../JS/Fragment/GA_headScript.php';
 		require '../JS/Fragment/GA_track.js';
 		// require '../JS/Fragment/Adsense_auto.php';
 ?>
