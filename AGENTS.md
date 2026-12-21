@@ -41,3 +41,7 @@ The homepage tree specification applies recursively to every branch and takes pr
 - For native article tables, verify narrow-screen page width as well as row count. Keep a wide table scrollable within the article rather than allowing its minimum content width to expand the page; preserve any necessary layout markup in the canonical Notion source.
 
 - Bottom navigation captions keep the arrows beside the label with balanced vertical padding and enough height for two lines. Use a single arrow shape mirrored for left and right directions. Fixed-height inline-block captions can clip an entire long title. Verify the rendered caption at desktop and mobile widths, and rebuild all routes when the shared Framework navigation styles change.
+
+## Editorial titles and headings
+
+- Do not end article titles, subtitles (including the Notion Description displayed as a subtitle), or declarative section headings with a full stop. Preserve question marks in interrogative headings.
