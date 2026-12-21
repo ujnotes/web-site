@@ -40,4 +40,4 @@ The homepage tree specification applies recursively to every branch and takes pr
 
 - For native article tables, verify narrow-screen page width as well as row count. Keep a wide table scrollable within the article rather than allowing its minimum content width to expand the page; preserve any necessary layout markup in the canonical Notion source.
 
-- Bottom navigation captions need a flex row with a non-shrinking arrow and a shrinkable, two-line title. Fixed-height inline-block captions can move an entire long title below the clipped area. Verify the rendered caption at desktop and mobile widths, and rebuild all routes when the shared Framework navigation styles change.
+- Bottom navigation tiles place rounded direction badges inside the bottom left, center, and right of their images. Captions need vertical padding and enough height for two lines. Fixed-height inline-block captions can clip an entire long title. Verify the rendered badge and caption at desktop and mobile widths, and rebuild all routes when the shared Framework navigation styles change.
